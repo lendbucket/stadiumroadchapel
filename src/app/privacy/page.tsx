@@ -5,6 +5,16 @@ export const metadata: Metadata = {
   title: "Privacy Policy | Stadium Road Chapel",
   description: "Privacy policy for Stadium Road Chapel in Alice, Texas. How we collect, use, and protect your personal information when you visit our site or make a donation.",
   alternates: { canonical: `${SITE_URL}/privacy` },
+  openGraph: {
+    title: "Privacy Policy | Stadium Road Chapel",
+    description: "Privacy policy for Stadium Road Chapel in Alice, Texas. How we collect, use, and protect your personal information when you visit our site or make a donation.",
+    url: `${SITE_URL}/privacy`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Privacy Policy | Stadium Road Chapel",
+    description: "Privacy policy for Stadium Road Chapel in Alice, Texas. How we collect, use, and protect your personal information when you visit our site or make a donation.",
+  },
 };
 
 export default function PrivacyPage() {

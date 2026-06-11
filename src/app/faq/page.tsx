@@ -9,6 +9,16 @@ export const metadata: Metadata = {
   description:
     "Answers to common questions about Stadium Road Chapel in Alice, Texas. Learn about our non-denominational approach, the building timeline, giving, and how to get involved.",
   alternates: { canonical: `${SITE_URL}/faq` },
+  openGraph: {
+    title: "FAQ | Stadium Road Chapel in Alice, TX",
+    description: "Answers to common questions about Stadium Road Chapel in Alice, Texas. Learn about our non-denominational approach, the building timeline, giving, and how to get involved.",
+    url: `${SITE_URL}/faq`,
+  },
+  twitter: {
+    card: "summary",
+    title: "FAQ | Stadium Road Chapel in Alice, TX",
+    description: "Answers to common questions about Stadium Road Chapel in Alice, Texas. Learn about our non-denominational approach, the building timeline, giving, and how to get involved.",
+  },
 };
 
 function FAQSchema() {

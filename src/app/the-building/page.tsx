@@ -8,6 +8,16 @@ export const metadata: Metadata = {
   description:
     "The building plan for Stadium Road Chapel in Alice, Texas. A 1.18-acre site across from the new Alice Memorial Stadium, with a target chapel completion by 2027.",
   alternates: { canonical: `${SITE_URL}/the-building` },
+  openGraph: {
+    title: "The Chapel Building | Stadium Road Chapel",
+    description: "The building plan for Stadium Road Chapel in Alice, Texas. A 1.18-acre site across from the new Alice Memorial Stadium, with a target chapel completion by 2027.",
+    url: `${SITE_URL}/the-building`,
+  },
+  twitter: {
+    card: "summary",
+    title: "The Chapel Building | Stadium Road Chapel",
+    description: "The building plan for Stadium Road Chapel in Alice, Texas. A 1.18-acre site across from the new Alice Memorial Stadium, with a target chapel completion by 2027.",
+  },
 };
 
 export default function TheBuildingPage() {

@@ -8,6 +8,16 @@ export const metadata: Metadata = {
   description:
     "Visit the Stadium Road Chapel site at 150 Stadium Dr in Alice, Texas. See the 1.18 acres across from the new Alice Memorial Stadium where a chapel will stand by 2027.",
   alternates: { canonical: `${SITE_URL}/visit` },
+  openGraph: {
+    title: "Visit Us in Alice, Texas | Stadium Road Chapel",
+    description: "Visit the Stadium Road Chapel site at 150 Stadium Dr in Alice, Texas. See the 1.18 acres across from the new Alice Memorial Stadium where a chapel will stand by 2027.",
+    url: `${SITE_URL}/visit`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Visit Us in Alice, Texas | Stadium Road Chapel",
+    description: "Visit the Stadium Road Chapel site at 150 Stadium Dr in Alice, Texas. See the 1.18 acres across from the new Alice Memorial Stadium where a chapel will stand by 2027.",
+  },
 };
 
 export default function VisitPage() {

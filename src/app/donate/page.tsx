@@ -7,7 +7,7 @@ import {
   DONATION_AMOUNTS,
   RECOGNITION_LANGUAGE,
 } from "@/data/giving";
-import { TAX_LANGUAGE, LEGAL_ENTITY } from "@/lib/constants";
+import { TAX_LANGUAGE, LEGAL_ENTITY, CONTACT_EMAIL } from "@/lib/constants";
 
 export default function DonatePage() {
   const [amount, setAmount] = useState<number | null>(null);
@@ -21,8 +21,8 @@ export default function DonatePage() {
   const effectiveAmount = amount ?? (customAmount ? Number(customAmount) : 0);
 
   async function handleDonate() {
-    if (!effectiveAmount || effectiveAmount < 1) {
-      setError("Please select or enter a donation amount.");
+    if (!effectiveAmount || effectiveAmount < 5) {
+      setError("The minimum donation is $5.00.");
       return;
     }
 
@@ -138,9 +138,9 @@ export default function DonatePage() {
                     <input
                       id="custom-amount"
                       type="number"
-                      min="1"
+                      min="5"
                       step="1"
-                      placeholder="0"
+                      placeholder="5"
                       value={customAmount}
                       onChange={(e) => {
                         setCustomAmount(e.target.value);
@@ -190,6 +190,68 @@ export default function DonatePage() {
                   150 Stadium Dr
                   <br />
                   Alice, TX 78332
+                </p>
+              </div>
+
+              {/* In-Kind Gifts */}
+              <div className="bg-sand-50 rounded-2xl p-6 sm:p-8 border border-sand-200 mt-6">
+                <h3 className="font-display text-lg font-semibold text-oak mb-3">
+                  In-Kind Gifts
+                </h3>
+                <p className="text-oak-500 font-body text-sm leading-relaxed">
+                  If you have trades, materials, or labor to contribute to the
+                  chapel build, we would like to hear from you. In-kind gifts
+                  can make a real difference in what we are able to accomplish.
+                </p>
+                <p className="text-oak-500 font-body text-sm leading-relaxed mt-3">
+                  Contact us at{" "}
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    className="text-gold-600 hover:text-gold-700 underline underline-offset-2"
+                  >
+                    {CONTACT_EMAIL}
+                  </a>{" "}
+                  to discuss how your skills or resources can help.
+                </p>
+              </div>
+
+              {/* Where Your Gift Goes */}
+              <div className="bg-white rounded-2xl p-6 sm:p-8 border border-limestone-200 shadow-sm mt-6">
+                <h3 className="font-display text-xl font-semibold text-oak mb-4">
+                  Where Your Gift Goes
+                </h3>
+                <p className="text-oak-500 font-body leading-relaxed mb-4">
+                  Every dollar given to Stadium Road Chapel supports three areas:
+                </p>
+                <ul className="space-y-3 mb-6">
+                  <li className="flex items-start gap-3">
+                    <div className="flex-shrink-0 w-2 h-2 mt-2 rounded-full bg-gold" />
+                    <p className="text-oak-500 font-body text-sm leading-relaxed">
+                      Construction of the chapel building
+                    </p>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <div className="flex-shrink-0 w-2 h-2 mt-2 rounded-full bg-gold" />
+                    <p className="text-oak-500 font-body text-sm leading-relaxed">
+                      Preparation of the grounds
+                    </p>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <div className="flex-shrink-0 w-2 h-2 mt-2 rounded-full bg-gold" />
+                    <p className="text-oak-500 font-body text-sm leading-relaxed">
+                      The ministries and community work of Stadium Road Chapel
+                    </p>
+                  </li>
+                </ul>
+                <p className="text-oak-400 font-body text-xs leading-relaxed">
+                  Financial questions are welcome at{" "}
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    className="text-gold-600 hover:text-gold-700 underline underline-offset-2"
+                  >
+                    {CONTACT_EMAIL}
+                  </a>
+                  .
                 </p>
               </div>
             </div>

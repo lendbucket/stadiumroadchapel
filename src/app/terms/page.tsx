@@ -5,6 +5,16 @@ export const metadata: Metadata = {
   title: "Terms of Use | Stadium Road Chapel",
   description: "Terms of use for the Stadium Road Chapel website in Alice, Texas. Read our terms before using the site, making donations, or submitting forms.",
   alternates: { canonical: `${SITE_URL}/terms` },
+  openGraph: {
+    title: "Terms of Use | Stadium Road Chapel",
+    description: "Terms of use for the Stadium Road Chapel website in Alice, Texas. Read our terms before using the site, making donations, or submitting forms.",
+    url: `${SITE_URL}/terms`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Terms of Use | Stadium Road Chapel",
+    description: "Terms of use for the Stadium Road Chapel website in Alice, Texas. Read our terms before using the site, making donations, or submitting forms.",
+  },
 };
 
 export default function TermsPage() {

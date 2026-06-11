@@ -8,6 +8,16 @@ export const metadata: Metadata = {
     "Thank you for your gift to Stadium Road Chapel in Alice, Texas. Your generosity is helping build a chapel that will serve this community for generations to come.",
   alternates: { canonical: `${SITE_URL}/donate/thank-you` },
   robots: { index: false },
+  openGraph: {
+    title: "Thank You | Stadium Road Chapel",
+    description: "Thank you for your gift to Stadium Road Chapel in Alice, Texas. Your generosity is helping build a chapel that will serve this community for generations to come.",
+    url: `${SITE_URL}/donate/thank-you`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Thank You | Stadium Road Chapel",
+    description: "Thank you for your gift to Stadium Road Chapel in Alice, Texas. Your generosity is helping build a chapel that will serve this community for generations to come.",
+  },
 };
 
 export default function ThankYouPage() {

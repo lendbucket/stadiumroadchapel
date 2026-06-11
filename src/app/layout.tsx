@@ -28,10 +28,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Chapel in Alice TX | Stadium Road Chapel",
-    description: SITE_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary",
   },
   robots: {
     index: true,

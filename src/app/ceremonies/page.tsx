@@ -8,6 +8,16 @@ export const metadata: Metadata = {
   description:
     "Plan your wedding, quinceanera blessing, or memorial service at Stadium Road Chapel in Alice, Texas. A warm, non-denominational space opening by 2027. All are welcome.",
   alternates: { canonical: `${SITE_URL}/ceremonies` },
+  openGraph: {
+    title: "Weddings and Ceremonies | Stadium Road Chapel",
+    description: "Plan your wedding, quinceanera blessing, or memorial service at Stadium Road Chapel in Alice, Texas. A warm, non-denominational space opening by 2027. All are welcome.",
+    url: `${SITE_URL}/ceremonies`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Weddings and Ceremonies | Stadium Road Chapel",
+    description: "Plan your wedding, quinceanera blessing, or memorial service at Stadium Road Chapel in Alice, Texas. A warm, non-denominational space opening by 2027. All are welcome.",
+  },
 };
 
 export default function CeremoniesPage() {

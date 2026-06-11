@@ -8,6 +8,16 @@ export const metadata: Metadata = {
   description:
     "Stadium Road Chapel serves Alice, Jim Wells County, and a dozen South Texas communities. Learn how the chapel plans to support families from Ben Bolt to Corpus Christi.",
   alternates: { canonical: `${SITE_URL}/community` },
+  openGraph: {
+    title: "Serving Alice, TX | Stadium Road Chapel",
+    description: "Stadium Road Chapel serves Alice, Jim Wells County, and a dozen South Texas communities. Learn how the chapel plans to support families from Ben Bolt to Corpus Christi.",
+    url: `${SITE_URL}/community`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Serving Alice, TX | Stadium Road Chapel",
+    description: "Stadium Road Chapel serves Alice, Jim Wells County, and a dozen South Texas communities. Learn how the chapel plans to support families from Ben Bolt to Corpus Christi.",
+  },
 };
 
 const COMMUNITIES = [

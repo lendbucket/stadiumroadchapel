@@ -12,6 +12,16 @@ export const metadata: Metadata = {
   title: "Donation Terms | Stadium Road Chapel",
   description: "Donation terms for Stadium Road Chapel in Alice, Texas. Read about how gifts are used, recurring donation policies, refunds, and the Founding Builders program.",
   alternates: { canonical: `${SITE_URL}/donation-terms` },
+  openGraph: {
+    title: "Donation Terms | Stadium Road Chapel",
+    description: "Donation terms for Stadium Road Chapel in Alice, Texas. Read about how gifts are used, recurring donation policies, refunds, and the Founding Builders program.",
+    url: `${SITE_URL}/donation-terms`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Donation Terms | Stadium Road Chapel",
+    description: "Donation terms for Stadium Road Chapel in Alice, Texas. Read about how gifts are used, recurring donation policies, refunds, and the Founding Builders program.",
+  },
 };
 
 export default function DonationTermsPage() {

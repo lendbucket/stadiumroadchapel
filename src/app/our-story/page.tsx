@@ -8,6 +8,16 @@ export const metadata: Metadata = {
   description:
     "How Stadium Road Chapel came to be in Alice, Texas. Learn why a non-denominational chapel is rising across from the new Alice Memorial Stadium on a road this town knows.",
   alternates: { canonical: `${SITE_URL}/our-story` },
+  openGraph: {
+    title: "Our Story | Stadium Road Chapel",
+    description: "How Stadium Road Chapel came to be in Alice, Texas. Learn why a non-denominational chapel is rising across from the new Alice Memorial Stadium on a road this town knows.",
+    url: `${SITE_URL}/our-story`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Our Story | Stadium Road Chapel",
+    description: "How Stadium Road Chapel came to be in Alice, Texas. Learn why a non-denominational chapel is rising across from the new Alice Memorial Stadium on a road this town knows.",
+  },
 };
 
 export default function OurStoryPage() {

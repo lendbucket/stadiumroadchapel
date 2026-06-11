@@ -7,9 +7,9 @@ export async function POST(req: NextRequest) {
     const body = await req.json();
     const { amount, frequency } = body;
 
-    if (!amount || amount < 100) {
+    if (!amount || amount < 500) {
       return NextResponse.json(
-        { error: "Minimum donation is $1.00." },
+        { error: "The minimum donation is $5.00." },
         { status: 400 }
       );
     }

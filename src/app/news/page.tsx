@@ -9,6 +9,16 @@ export const metadata: Metadata = {
   description:
     "Follow the latest updates on the Stadium Road Chapel build in Alice, Texas. Honest construction news, project milestones, and community updates from Stadium Road.",
   alternates: { canonical: `${SITE_URL}/news` },
+  openGraph: {
+    title: "Chapel Build News | Stadium Road Chapel",
+    description: "Follow the latest updates on the Stadium Road Chapel build in Alice, Texas. Honest construction news, project milestones, and community updates from Stadium Road.",
+    url: `${SITE_URL}/news`,
+  },
+  twitter: {
+    card: "summary",
+    title: "Chapel Build News | Stadium Road Chapel",
+    description: "Follow the latest updates on the Stadium Road Chapel build in Alice, Texas. Honest construction news, project milestones, and community updates from Stadium Road.",
+  },
 };
 
 export default function NewsPage() {
