@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FAQ_ITEMS } from "@/data/faq";
-import { SITE_NAME, SITE_URL } from "@/lib/constants";
+import { SITE_URL } from "@/lib/constants";
+import BreadcrumbSchema from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "FAQ About Stadium Road Chapel in Alice",
+  title: "FAQ | Stadium Road Chapel in Alice, TX",
   description:
     "Frequently asked questions about Stadium Road Chapel in Alice, Texas. Learn about our denomination, location, giving, volunteering, and more.",
   alternates: { canonical: `${SITE_URL}/faq` },
@@ -35,12 +36,13 @@ function FAQSchema() {
 export default function FAQPage() {
   return (
     <>
+      <BreadcrumbSchema items={[{ name: "FAQ", href: "/faq" }]} />
       <FAQSchema />
 
       <section className="bg-oak text-limestone-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight">
-            {SITE_NAME} FAQ for Alice, TX
+            Frequently Asked Questions About the Chapel in Alice
           </h1>
           <p className="mt-4 text-limestone-200 font-body text-lg max-w-2xl leading-relaxed">
             Answers to the questions we hear most about the chapel project.

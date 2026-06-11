@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, ADDRESS, SITE_URL } from "@/lib/constants";
+import BreadcrumbSchema from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Visit the Chapel Site in Alice, Texas",
+  title: "Visit Us in Alice, Texas | Stadium Road Chapel",
   description:
     "Visit the Stadium Road Chapel building site at 150 Stadium Dr in Alice, TX. See the land across from the Coyotes stadium where a new chapel is being built.",
   alternates: { canonical: `${SITE_URL}/visit` },
@@ -12,10 +13,11 @@ export const metadata: Metadata = {
 export default function VisitPage() {
   return (
     <>
+      <BreadcrumbSchema items={[{ name: "Visit", href: "/visit" }]} />
       <section className="bg-oak text-limestone-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight">
-            Visit the Chapel Site in Alice
+            Visit the Chapel Site in Alice, Texas
           </h1>
           <p className="mt-4 text-limestone-200 font-body text-lg max-w-2xl leading-relaxed">
             The land is secured. Come see where {SITE_NAME} will stand.

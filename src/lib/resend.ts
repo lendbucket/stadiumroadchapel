@@ -11,7 +11,7 @@ export function getResend(): Resend | null {
 }
 
 export function getFromEmail(): string {
-  return process.env.RESEND_FROM_EMAIL || "onboarding@resend.dev";
+  return process.env.LEAD_FROM_EMAIL || "onboarding@resend.dev";
 }
 
 export const NOTIFY_EMAIL = "inquiry@stadiumroadchapel.com";

@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { NEWS_POSTS } from "@/data/news";
 import { SITE_URL } from "@/lib/constants";
+import BreadcrumbSchema from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "News from Stadium Road Chapel in Alice",
+  title: "Chapel Build News | Stadium Road Chapel",
   description:
     "Follow the latest updates on the Stadium Road Chapel build in Alice, Texas. Construction news, milestones, and community updates.",
   alternates: { canonical: `${SITE_URL}/news` },
@@ -13,10 +14,11 @@ export const metadata: Metadata = {
 export default function NewsPage() {
   return (
     <>
+      <BreadcrumbSchema items={[{ name: "News", href: "/news" }]} />
       <section className="bg-oak text-limestone-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight">
-            Chapel Build News from Alice
+            Chapel Build News in Alice, Texas
           </h1>
           <p className="mt-4 text-limestone-200 font-body text-lg max-w-2xl leading-relaxed">
             Updates on the Stadium Road Chapel project as it happens. No

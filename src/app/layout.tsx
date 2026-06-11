@@ -21,8 +21,8 @@ const archivo = Archivo({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} | A New Chapel in Alice, Texas`,
-    template: `%s | ${SITE_NAME}`,
+    default: "Chapel in Alice TX | Stadium Road Chapel",
+    template: "%s",
   },
   description: SITE_DESCRIPTION,
   openGraph: {
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} | A New Chapel in Alice, Texas`,
+    title: "Chapel in Alice TX | Stadium Road Chapel",
     description: SITE_DESCRIPTION,
   },
   robots: {

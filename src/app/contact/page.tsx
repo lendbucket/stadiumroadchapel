@@ -44,7 +44,7 @@ export default function ContactPage() {
       <section className="bg-oak text-limestone-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight">
-            Contact {SITE_NAME} in Alice
+            Contact Stadium Road Chapel in Alice, TX
           </h1>
           <p className="mt-4 text-limestone-200 font-body text-lg max-w-2xl leading-relaxed">
             Have a question, want to get involved, or just want to say hello?

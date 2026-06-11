@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_NAME, LEGAL_ENTITY, CONTACT_EMAIL, SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Terms of Use",
+  title: "Terms of Use | Stadium Road Chapel",
   description: `Terms of use for the ${SITE_NAME} website.`,
   alternates: { canonical: `${SITE_URL}/terms` },
 };

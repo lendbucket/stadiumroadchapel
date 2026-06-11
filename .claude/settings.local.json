@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --use-npm)",
+      "Bash(npx create-next-app@15.3.3 stadium-road-chapel-temp --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --use-npm)",
+      "Bash(cp -r stadium-road-chapel-temp/* .)",
+      "Bash(cp stadium-road-chapel-temp/.gitignore .)",
+      "Bash(cp stadium-road-chapel-temp/.eslintrc.json .)",
+      "Bash(rm -rf stadium-road-chapel-temp)",
+      "Bash(ls src/)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm install:*)",
+      "Bash(mkdir -p src/components src/lib src/data src/app/about src/app/visit src/app/donate/thank-you src/app/news src/app/contact src/app/prayer src/app/volunteer src/app/faq src/app/privacy src/app/terms src/app/donation-terms src/app/api/contact src/app/api/prayer src/app/api/volunteer src/app/api/subscribe src/app/api/donate src/app/api/stripe/webhook src/app/not-found public/images)",
+      "Bash(mv \"Stadium Road Chapel - Black \\(1\\).png\" public/images/logo-dark.png)",
+      "Bash(mv \"Stadium Road Chapel - White \\(1\\).png\" public/images/logo-light.png)",
+      "Bash(npm run:*)",
+      "Bash(mkdir -p src/app/our-story src/app/the-building src/app/ceremonies src/app/community)",
+      "Bash(mv src/app/about/page.tsx src/app/our-story/page.tsx)",
+      "Bash(rmdir src/app/about)",
+      "Bash(npm info:*)",
+      "Bash(node -e \"const v=JSON.parse\\(require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\)\\); const stable=v.filter\\(x=>!x.includes\\('-'\\)&&x.startsWith\\('15.'\\)\\); console.log\\(stable[stable.length-1]\\);\")",
+      "Bash(npm view:*)"
+    ]
+  }
+}

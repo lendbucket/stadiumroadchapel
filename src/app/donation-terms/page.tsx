@@ -9,7 +9,7 @@ import {
 } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Donation Terms",
+  title: "Donation Terms | Stadium Road Chapel",
   description: `Donation terms and conditions for giving to ${SITE_NAME} in Alice, Texas.`,
   alternates: { canonical: `${SITE_URL}/donation-terms` },
 };

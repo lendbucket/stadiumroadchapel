@@ -14,7 +14,7 @@ export default function HomePage() {
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 lg:py-40">
           <div className="max-w-3xl">
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
-              A New Chapel for Alice, Texas
+              A Chapel Rising on Stadium Road in Alice, Texas
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-limestone-200 font-body leading-relaxed max-w-2xl">
               {SITE_NAME} is being built on Stadium Road, across from the
@@ -29,7 +29,7 @@ export default function HomePage() {
                 Give to the Build
               </Link>
               <Link
-                href="/about"
+                href="/our-story"
                 className="btn-outline border-limestone-300 text-limestone-100 hover:bg-limestone-100 hover:text-oak text-base px-8 py-4"
               >
                 Our Story
@@ -59,7 +59,7 @@ export default function HomePage() {
                 everyone already knows.
               </p>
               <Link
-                href="/about"
+                href="/our-story"
                 className="inline-flex items-center mt-6 text-gold-600 font-body font-semibold hover:text-gold-700 transition-colors group"
               >
                 Read the full story

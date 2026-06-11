@@ -7,7 +7,7 @@ import {
   DONATION_AMOUNTS,
   RECOGNITION_LANGUAGE,
 } from "@/data/giving";
-import { TAX_LANGUAGE, SITE_NAME, LEGAL_ENTITY } from "@/lib/constants";
+import { TAX_LANGUAGE, LEGAL_ENTITY } from "@/lib/constants";
 
 export default function DonatePage() {
   const [amount, setAmount] = useState<number | null>(null);
@@ -61,7 +61,7 @@ export default function DonatePage() {
       <section className="bg-oak text-limestone-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight">
-            Give to {SITE_NAME} in Alice
+            Give Toward the Chapel Build in Alice, Texas
           </h1>
           <p className="mt-4 text-limestone-200 font-body text-lg max-w-2xl leading-relaxed">
             Every dollar goes toward building a chapel for this community.

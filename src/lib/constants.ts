@@ -15,25 +15,44 @@ export const ADDRESS = {
 export const CONTACT_EMAIL = "inquiry@stadiumroadchapel.com";
 export const LEGAL_ENTITY = "Stadium Road Chapel";
 
-export const NAV_LINKS = [
-  { href: "/about", label: "About" },
+export interface NavLink {
+  href: string;
+  label: string;
+  children?: { href: string; label: string }[];
+}
+
+export const NAV_LINKS: NavLink[] = [
+  { href: "/our-story", label: "Our Story" },
+  { href: "/the-building", label: "The Building" },
   { href: "/visit", label: "Visit" },
-  { href: "/news", label: "News" },
+  { href: "/ceremonies", label: "Ceremonies" },
+  {
+    href: "/community",
+    label: "Community",
+    children: [
+      { href: "/community", label: "Serving Alice" },
+      { href: "/volunteer", label: "Volunteer" },
+      { href: "/prayer", label: "Prayer Requests" },
+      { href: "/news", label: "News" },
+    ],
+  },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
 export const FOOTER_LINKS = {
   chapel: [
-    { href: "/about", label: "About" },
+    { href: "/our-story", label: "Our Story" },
+    { href: "/the-building", label: "The Building" },
     { href: "/visit", label: "Visit" },
-    { href: "/news", label: "News" },
-    { href: "/faq", label: "FAQ" },
+    { href: "/ceremonies", label: "Ceremonies" },
+    { href: "/community", label: "Community" },
   ],
   connect: [
     { href: "/contact", label: "Contact" },
     { href: "/prayer", label: "Prayer Requests" },
     { href: "/volunteer", label: "Volunteer" },
+    { href: "/news", label: "News" },
     { href: "/donate", label: "Give" },
   ],
   legal: [

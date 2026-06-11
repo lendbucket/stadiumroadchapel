@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getStripe } from "@/lib/stripe";
+import { SITE_URL } from "@/lib/constants";
 
 export async function POST(req: NextRequest) {
   try {
@@ -21,8 +22,6 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.stadiumroadchapel.com";
-
     if (frequency === "monthly") {
       const session = await stripe.checkout.sessions.create({
         mode: "subscription",
@@ -40,8 +39,8 @@ export async function POST(req: NextRequest) {
             quantity: 1,
           },
         ],
-        success_url: `${siteUrl}/donate/thank-you?session_id={CHECKOUT_SESSION_ID}`,
-        cancel_url: `${siteUrl}/donate`,
+        success_url: `${SITE_URL}/donate/thank-you?session_id={CHECKOUT_SESSION_ID}`,
+        cancel_url: `${SITE_URL}/donate`,
       });
 
       return NextResponse.json({ url: session.url });
@@ -62,8 +61,8 @@ export async function POST(req: NextRequest) {
           quantity: 1,
         },
       ],
-      success_url: `${siteUrl}/donate/thank-you?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${siteUrl}/donate`,
+      success_url: `${SITE_URL}/donate/thank-you?session_id={CHECKOUT_SESSION_ID}`,
+      cancel_url: `${SITE_URL}/donate`,
     });
 
     return NextResponse.json({ url: session.url });

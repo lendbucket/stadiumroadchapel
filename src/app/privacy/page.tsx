@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_NAME, CONTACT_EMAIL, SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
+  title: "Privacy Policy | Stadium Road Chapel",
   description: `Privacy policy for ${SITE_NAME}. How we collect, use, and protect your information.`,
   alternates: { canonical: `${SITE_URL}/privacy` },
 };

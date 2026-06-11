@@ -28,6 +28,14 @@ function OrganizationSchema() {
       longitude: -98.073,
     },
     logo: `${SITE_URL}/images/logo-dark.png`,
+    potentialAction: {
+      "@type": "DonateAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${SITE_URL}/donate`,
+      },
+      name: "Give to Stadium Road Chapel",
+    },
   };
 
   return (
