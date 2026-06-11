@@ -4,6 +4,7 @@ import {
   SITE_NAME,
   ADDRESS,
   CONTACT_EMAIL,
+  CONTACT_PHONE,
   FOOTER_LINKS,
   INDEPENDENCE_LINE,
 } from "@/lib/constants";
@@ -31,8 +32,14 @@ export default function Footer() {
               {ADDRESS.city}, {ADDRESS.state} {ADDRESS.zip}
             </address>
             <a
-              href={`mailto:${CONTACT_EMAIL}`}
+              href={`tel:+1${CONTACT_PHONE.replace(/-/g, "")}`}
               className="text-sm text-limestone-300 hover:text-gold-300 transition-colors mt-2 block"
+            >
+              {CONTACT_PHONE}
+            </a>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="text-sm text-limestone-300 hover:text-gold-300 transition-colors mt-1 block"
             >
               {CONTACT_EMAIL}
             </a>

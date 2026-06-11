@@ -8,32 +8,40 @@ export interface GivingTier {
 
 export const FOUNDING_BUILDERS_TIERS: GivingTier[] = [
   {
-    name: "Cornerstone Builder",
+    name: "Cornerstone Builders",
     slug: "cornerstone",
-    oneTime: "$1,000 or more",
-    monthly: "$100/month for 12 months or longer",
+    oneTime: "$5,000 and above",
+    monthly: "$425/month for 12 months",
     description:
-      "The cornerstone is the first stone set in a foundation. Cornerstone Builders are the earliest and most generous supporters of this chapel.",
+      "The cornerstone is the first stone laid. Cornerstone Builders make the largest early commitment to this chapel and its future in Alice.",
   },
   {
-    name: "Foundation Builder",
+    name: "Beam Builders",
+    slug: "beam",
+    oneTime: "$1,000 to $4,999",
+    monthly: "$85/month for 12 months",
+    description:
+      "Beams carry the weight of the structure. Beam Builders provide the critical support that holds this project together.",
+  },
+  {
+    name: "Foundation Builders",
     slug: "foundation",
-    oneTime: "$500 or more",
-    monthly: "$50/month for 12 months or longer",
+    oneTime: "$250 to $999",
+    monthly: "$25/month for 12 months",
     description:
-      "A strong foundation holds everything above it. Foundation Builders provide the steady support that makes this project possible.",
+      "A strong foundation holds everything above it. Foundation Builders give this chapel solid ground to stand on.",
   },
   {
-    name: "Ground Breaker",
-    slug: "ground-breaker",
-    oneTime: "$250 or more",
-    monthly: "$25/month for 12 months or longer",
+    name: "Friends of the Chapel",
+    slug: "friends",
+    oneTime: "Every gift of any size",
+    monthly: "Any amount monthly",
     description:
-      "Every building starts when someone breaks ground. Ground Breakers step up early and help turn an open piece of land into something real.",
+      "Every gift matters equally in purpose. Friends of the Chapel are the people who showed up when it counted, regardless of the amount.",
   },
 ];
 
 export const DONATION_AMOUNTS = [25, 50, 100, 250, 500, 1000] as const;
 
 export const RECOGNITION_LANGUAGE =
-  "Founding Builders who choose to be recognized will be acknowledged in the chapel when it opens. Participation is completely voluntary, and donors may choose to remain anonymous.";
+  "Founding Builders are recognized only with the donor's written consent. Every gift matters equally in purpose. Donors may choose to remain anonymous at any time.";

@@ -1,7 +1,7 @@
 export const SITE_NAME = "Stadium Road Chapel";
 export const SITE_URL = "https://www.stadiumroadchapel.com";
 export const SITE_DESCRIPTION =
-  "A new non-denominational chapel being built on Stadium Road in Alice, Texas. All are welcome.";
+  "Stadium Road Chapel is a non-denominational chapel being built in Alice, Texas, across from the new Alice Memorial Stadium. Doors planned for 2027. All are welcome.";
 
 export const ADDRESS = {
   street: "150 Stadium Dr",
@@ -13,6 +13,7 @@ export const ADDRESS = {
 };
 
 export const CONTACT_EMAIL = "inquiry@stadiumroadchapel.com";
+export const CONTACT_PHONE = "540-447-9432";
 export const LEGAL_ENTITY = "Stadium Road Chapel";
 
 export interface NavLink {
@@ -66,4 +67,4 @@ export const TAX_LANGUAGE =
   "Stadium Road Chapel is a Texas nonprofit organization. Donors should consult a tax advisor regarding the deductibility of contributions.";
 
 export const INDEPENDENCE_LINE =
-  "Stadium Road Chapel is an independent, non-denominational house of worship. We are not affiliated with any denomination, network, or parent organization.";
+  "Stadium Road Chapel is an independent, non-denominational house of worship. We are not affiliated with, sponsored by, or endorsed by Alice ISD, Alice High School, or Alice Memorial Stadium.";

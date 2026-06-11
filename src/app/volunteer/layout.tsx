@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Volunteer in Alice TX | Stadium Road Chapel",
   description:
-    "Sign up to volunteer for the Stadium Road Chapel build in Alice, Texas. We need people with all kinds of skills and availability.",
+    "Volunteer for the Stadium Road Chapel build in Alice, Texas. We need people with all kinds of skills, from construction trades to community outreach. Sign up today.",
   alternates: { canonical: `${SITE_URL}/volunteer` },
 };
 

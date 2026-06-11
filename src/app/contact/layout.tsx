@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Contact Us in Alice, TX | Stadium Road Chapel",
   description:
-    "Get in touch with Stadium Road Chapel in Alice, Texas. Send a message, sign up for build updates, or find our mailing address.",
+    "Contact Stadium Road Chapel in Alice, Texas. Send a message, sign up for chapel build updates, submit a prayer request, or find our mailing address and phone number.",
   alternates: { canonical: `${SITE_URL}/contact` },
 };
 

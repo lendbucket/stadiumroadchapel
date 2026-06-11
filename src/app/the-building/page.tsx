@@ -6,7 +6,7 @@ import BreadcrumbSchema from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "The Chapel Building | Stadium Road Chapel",
   description:
-    "The chapel building plan for Stadium Road Chapel in Alice, Texas. A 1.18-acre site on Stadium Road with a target completion by 2027.",
+    "The building plan for Stadium Road Chapel in Alice, Texas. A 1.18-acre site across from the new Alice Memorial Stadium, with a target chapel completion by 2027.",
   alternates: { canonical: `${SITE_URL}/the-building` },
 };
 
@@ -20,7 +20,7 @@ export default function TheBuildingPage() {
             Building a Chapel in Alice, TX by 2027
           </h1>
           <p className="mt-4 text-limestone-200 font-body text-lg max-w-2xl leading-relaxed">
-            1.18 acres on Stadium Road, across from the Coyotes stadium. Here
+            1.18 acres on Stadium Road, across from the new Alice Memorial Stadium. Here
             is what we are building and where things stand.
           </p>
         </div>
@@ -35,7 +35,7 @@ export default function TheBuildingPage() {
               </h2>
               <p className="text-oak-500 font-body leading-relaxed text-lg mb-6">
                 The chapel site is 1.18 acres at {ADDRESS.full}, directly across
-                Stadium Road from the Alice Coyotes stadium. It is flat, open
+                Stadium Road from the new Alice Memorial Stadium. It is flat, open
                 land in Jim Wells County with room to build and room to grow.
               </p>
               <p className="text-oak-500 font-body leading-relaxed text-lg mb-6">

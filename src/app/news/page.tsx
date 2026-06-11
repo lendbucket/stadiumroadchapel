@@ -7,7 +7,7 @@ import BreadcrumbSchema from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Chapel Build News | Stadium Road Chapel",
   description:
-    "Follow the latest updates on the Stadium Road Chapel build in Alice, Texas. Construction news, milestones, and community updates.",
+    "Follow the latest updates on the Stadium Road Chapel build in Alice, Texas. Honest construction news, project milestones, and community updates from Stadium Road.",
   alternates: { canonical: `${SITE_URL}/news` },
 };
 

@@ -3,7 +3,7 @@ import { SITE_NAME, LEGAL_ENTITY, CONTACT_EMAIL, SITE_URL } from "@/lib/constant
 
 export const metadata: Metadata = {
   title: "Terms of Use | Stadium Road Chapel",
-  description: `Terms of use for the ${SITE_NAME} website.`,
+  description: "Terms of use for the Stadium Road Chapel website in Alice, Texas. Read our terms before using the site, making donations, or submitting forms.",
   alternates: { canonical: `${SITE_URL}/terms` },
 };
 

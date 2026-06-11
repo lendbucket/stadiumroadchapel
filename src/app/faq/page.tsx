@@ -7,7 +7,7 @@ import BreadcrumbSchema from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "FAQ | Stadium Road Chapel in Alice, TX",
   description:
-    "Frequently asked questions about Stadium Road Chapel in Alice, Texas. Learn about our denomination, location, giving, volunteering, and more.",
+    "Answers to common questions about Stadium Road Chapel in Alice, Texas. Learn about our non-denominational approach, the building timeline, giving, and how to get involved.",
   alternates: { canonical: `${SITE_URL}/faq` },
 };
 

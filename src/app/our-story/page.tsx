@@ -6,7 +6,7 @@ import BreadcrumbSchema from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Our Story | Stadium Road Chapel",
   description:
-    "The story behind Stadium Road Chapel in Alice, Texas. A non-denominational chapel rising on a road this town already knows, across from the Coyotes stadium.",
+    "How Stadium Road Chapel came to be in Alice, Texas. Learn why a non-denominational chapel is rising across from the new Alice Memorial Stadium on a road this town knows.",
   alternates: { canonical: `${SITE_URL}/our-story` },
 };
 
@@ -67,7 +67,7 @@ export default function OurStoryPage() {
           <p className="text-oak-500 font-body leading-relaxed text-lg mb-6">
             Stadium Road is one of those streets that everyone in town knows.
             You drive it to get to the game, to cut across town, to run errands
-            on the weekend. The Coyotes stadium at the end of the road is where
+            on the weekend. The stadium at the end of the road is where
             Alice comes together. It has been that way for decades.
           </p>
           <p className="text-oak-500 font-body leading-relaxed text-lg mb-6">
@@ -141,7 +141,7 @@ export default function OurStoryPage() {
                   <p className="font-body font-semibold text-oak">Land Acquired</p>
                   <p className="text-sm text-oak-400 font-body">
                     1.18 acres at {ADDRESS.full}, directly across from the
-                    Alice Coyotes stadium
+                    new Alice Memorial Stadium
                   </p>
                 </div>
               </div>

@@ -6,7 +6,7 @@ import BreadcrumbSchema from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Serving Alice, TX | Stadium Road Chapel",
   description:
-    "Stadium Road Chapel is being built to serve Alice, Jim Wells County, and the surrounding communities of South Texas. Learn about our intended community efforts.",
+    "Stadium Road Chapel serves Alice, Jim Wells County, and a dozen South Texas communities. Learn how the chapel plans to support families from Ben Bolt to Corpus Christi.",
   alternates: { canonical: `${SITE_URL}/community` },
 };
 

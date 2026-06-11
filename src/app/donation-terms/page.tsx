@@ -10,7 +10,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Donation Terms | Stadium Road Chapel",
-  description: `Donation terms and conditions for giving to ${SITE_NAME} in Alice, Texas.`,
+  description: "Donation terms for Stadium Road Chapel in Alice, Texas. Read about how gifts are used, recurring donation policies, refunds, and the Founding Builders program.",
   alternates: { canonical: `${SITE_URL}/donation-terms` },
 };
 

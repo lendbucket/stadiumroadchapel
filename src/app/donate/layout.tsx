@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Give | Stadium Road Chapel, Alice TX",
   description:
-    "Support the building of Stadium Road Chapel in Alice, Texas. Give a one-time or monthly gift online or by check. Every dollar builds the foundation.",
+    "Give to Stadium Road Chapel in Alice, Texas. One-time or monthly gifts go directly toward building a chapel across from the new Alice Memorial Stadium. Give online or by check.",
   alternates: { canonical: `${SITE_URL}/donate` },
 };
 

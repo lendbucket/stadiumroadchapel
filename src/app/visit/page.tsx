@@ -6,7 +6,7 @@ import BreadcrumbSchema from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Visit Us in Alice, Texas | Stadium Road Chapel",
   description:
-    "Visit the Stadium Road Chapel building site at 150 Stadium Dr in Alice, TX. See the land across from the Coyotes stadium where a new chapel is being built.",
+    "Visit the Stadium Road Chapel site at 150 Stadium Dr in Alice, Texas. See the 1.18 acres across from the new Alice Memorial Stadium where a chapel will stand by 2027.",
   alternates: { canonical: `${SITE_URL}/visit` },
 };
 
@@ -35,7 +35,7 @@ export default function VisitPage() {
               <p className="text-oak-500 font-body leading-relaxed text-lg mb-6">
                 There is no building yet. What you will find is the land where
                 the chapel will be built, an open piece of ground on Stadium
-                Road in Alice. Across the road is the Alice Coyotes stadium, a
+                Road in Alice. Across the road is the new Alice Memorial Stadium, a
                 landmark that generations of families in this town know well.
               </p>
               <p className="text-oak-500 font-body leading-relaxed text-lg mb-6">
@@ -57,7 +57,7 @@ export default function VisitPage() {
               <p className="text-oak-500 font-body leading-relaxed text-lg mb-4">
                 Alice is about 45 miles west of Corpus Christi on Highway 44. The
                 chapel site is on Stadium Road, one of the most recognized
-                streets in town. If you know how to get to the Coyotes stadium,
+                streets in town. If you know how to get to the new Alice Memorial Stadium,
                 you know how to get here. The site is right across the road.
               </p>
 

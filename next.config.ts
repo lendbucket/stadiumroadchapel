@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
         destination: "/our-story",
         permanent: true,
       },
+      {
+        source: "/news/founding-builders-program-announced",
+        destination: "/news",
+        permanent: true,
+      },
     ];
   },
 };

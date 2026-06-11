@@ -6,7 +6,7 @@ import BreadcrumbSchema from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Weddings and Ceremonies | Stadium Road Chapel",
   description:
-    "Weddings, quinceaneras, and memorial services at Stadium Road Chapel in Alice, Texas. A non-denominational space for life's most important moments, opening by 2027.",
+    "Plan your wedding, quinceanera blessing, or memorial service at Stadium Road Chapel in Alice, Texas. A warm, non-denominational space opening by 2027. All are welcome.",
   alternates: { canonical: `${SITE_URL}/ceremonies` },
 };
 

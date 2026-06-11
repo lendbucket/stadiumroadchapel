@@ -12,22 +12,22 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     question: "Where is the chapel being built?",
     answer:
-      "The chapel site is at 150 Stadium Dr in Alice, Texas, directly across from the Alice Coyotes stadium. Alice is in Jim Wells County, about 45 miles west of Corpus Christi.",
+      "The chapel site is at 150 Stadium Dr in Alice, Texas, directly across from the new Alice Memorial Stadium. Alice is in Jim Wells County, about 45 miles west of Corpus Christi.",
   },
   {
     question: "When will the chapel open?",
     answer:
-      "There is no opening date yet. The project is in its early stages. Sign up for email updates on our Contact page or follow our News page for the latest.",
+      "Doors are planned to open in 2027. The land was secured in 2026, and we are working through design, permitting, and fundraising now. That timeline is a target, not a guarantee. Follow our News page for honest updates as things develop.",
   },
   {
     question: "Can I visit the site now?",
     answer:
-      "You are welcome to drive by the site at 150 Stadium Dr. There is no building yet, but you can see the land where the chapel will stand, right across from the stadium that generations of Alice families know.",
+      "You are welcome to drive by the site at 150 Stadium Dr. There is no building yet, but you can see the land where the chapel will stand, right across from the new Alice Memorial Stadium.",
   },
   {
     question: "How can I support the project?",
     answer:
-      "You can give through our Donate page. We accept one-time and monthly gifts. You can also volunteer your time or skills through our Volunteer page.",
+      "You can give through our Donate page. We accept one-time and monthly gifts at any amount. You can also volunteer your time or skills through our Volunteer page.",
   },
   {
     question: "Is my donation tax-deductible?",
@@ -37,7 +37,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     question: "What is the Founding Builders program?",
     answer:
-      "The Founding Builders program recognizes donors who contribute during the building phase of the chapel. There are three tiers: Cornerstone Builder, Foundation Builder, and Ground Breaker. Recognition is voluntary, and donors may remain anonymous.",
+      "The Founding Builders program recognizes donors who contribute during the building phase. There are four tiers: Cornerstone Builders, Beam Builders, Foundation Builders, and Friends of the Chapel. Every gift matters equally in purpose. Recognition is only with the donor's written consent.",
   },
   {
     question: "How do I submit a prayer request?",
