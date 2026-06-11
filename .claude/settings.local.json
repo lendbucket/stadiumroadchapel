@@ -19,7 +19,12 @@
       "Bash(rmdir src/app/about)",
       "Bash(npm info:*)",
       "Bash(node -e \"const v=JSON.parse\\(require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\)\\); const stable=v.filter\\(x=>!x.includes\\('-'\\)&&x.startsWith\\('15.'\\)\\); console.log\\(stable[stable.length-1]\\);\")",
-      "Bash(npm view:*)"
+      "Bash(npm view:*)",
+      "Bash(node -e \"const sharp = require\\('sharp'\\); sharp\\('public/images/logo-dark.png'\\).metadata\\(\\).then\\(m => console.log\\(JSON.stringify\\(m, null, 2\\)\\)\\)\")",
+      "Bash(node -e ':*)",
+      "Bash(mkdir -p scripts)",
+      "Bash(rm -f src/app/favicon.ico)",
+      "Bash(node scripts/generate-favicons.mjs)"
     ]
   }
 }
